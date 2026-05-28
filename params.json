@@ -109,10 +109,12 @@
       }
     },
     "container": {
-      "containerMode": "INHERIT"
+      "containerMode": "EXPLICIT_CONTAINER",
+      "containerConf": "eks-default"
     },
     "containerForVisualRecipesWorkloads": {
-      "containerMode": "INHERIT"
+      "containerMode": "EXPLICIT_CONTAINER",
+      "containerConf": "eks-default"
     },
     "datasetsCreationSettings": {
       "useGlobal": true,
